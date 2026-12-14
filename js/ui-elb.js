@@ -510,5 +510,8 @@
     if (flip) flip.clear();
   }
 
-  C.elbView = { mount, unmount };
+  // Called by app.js when the theme changes: the chart reads its colours from the CSS.
+  function themeChanged() { if (dom && dom.canvas) drawChart(); }
+
+  C.elbView = { mount, unmount, themeChanged };
 })(typeof globalThis !== 'undefined' ? globalThis : this);

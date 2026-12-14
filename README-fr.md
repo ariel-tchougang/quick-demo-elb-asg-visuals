@@ -18,7 +18,9 @@ l’algorithme de répartition ou rendez un barista malade au moment précis où
 > Load Balancing et d’Amazon EC2 Auto Scaling, avec les simplifications listées dans
 > [Quelle fidélité ?](#quelle-fidélité-).
 
-![Scène ELB](docs/elb-scene.png)
+| Mode jour | Mode nuit |
+|---|---|
+| ![Scène ELB](docs/elb-scene.png) | ![Scène ELB, mode nuit](docs/elb-scene-dark.png) |
 
 C’est la seconde moitié d’une paire. La démo compagnon
 [Amazon SQS et Amazon SNS](https://ariel-tchougang.github.io/quick-demo-sqs-sns-visuals/?lang=fr) ([dépôt](https://github.com/ariel-tchougang/quick-demo-sqs-sns-visuals)) montre
@@ -39,10 +41,13 @@ Adresses utiles (à ajouter à l’URL de la page) :
 | Adresse | Ouvre |
 |---|---|
 | `?lang=fr` / `?lang=en` | la page en français ou en anglais (le bouton en haut à droite bascule aussi) |
+| `?theme=dark` / `?theme=light` | le mode nuit ou jour, sans le retenir (pour des captures) |
 | `?auto=1` | la scène toute seule : calme, heure de pointe en tour à tour puis en moins de commandes en cours, retour au calme, un barista malade, en boucle |
 
-La page suit le thème clair/sombre du système et le réglage *réduire les animations* : dans ce cas,
-les éléments changent de place sans traverser l’écran.
+La page démarre dans le thème clair ou sombre du système. Le bouton 🌙/☀️ en haut à droite bascule
+entre le mode jour (salle lumineuse, projecteur faible) et le mode nuit, et retient le choix. La page
+suit aussi le réglage *réduire les animations* : dans ce cas, les éléments changent de place sans
+traverser l’écran.
 
 ---
 
@@ -150,7 +155,7 @@ quick-demo-elb-asg-visuals/
 │   ├── ui-elb.js       la scène
 │   └── app.js          navigation, langue, habillage de la page
 ├── tests/              tests de la simulation et de la politique de scaling
-└── docs/               capture d’écran pour ce README
+└── docs/               captures d’écran pour ce README (jour et nuit)
 ```
 
 La simulation est du JavaScript pur, indépendant de la page : son comportement est testé à part.

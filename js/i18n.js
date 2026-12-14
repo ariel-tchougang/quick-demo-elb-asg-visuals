@@ -15,6 +15,8 @@
       homeSnsSub: 'The café loudspeaker',
       homeSnsText: 'One announcement, sent at once to everyone who subscribed — or only to those who care.',
       language: 'Français',
+      themeToDark: 'Night mode',
+      themeToLight: 'Day mode',
 
       // SQS scene
       sqsTitle: 'Amazon SQS — the order queue',
@@ -230,6 +232,8 @@
       homeSnsSub: 'Le haut-parleur du café',
       homeSnsText: 'Une annonce, envoyée d’un coup à tous les abonnés — ou seulement à ceux qu’elle intéresse.',
       language: 'English',
+      themeToDark: 'Mode nuit',
+      themeToLight: 'Mode jour',
 
       sqsTitle: 'Amazon SQS — la file des commandes',
       colProducers: 'Caisses',

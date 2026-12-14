@@ -18,7 +18,9 @@ the routing algorithm or make a barista fall ill at the exact moment you are tal
 > of Elastic Load Balancing and Amazon EC2 Auto Scaling, with the simplifications listed in
 > [How faithful is it?](#how-faithful-is-it).
 
-![ELB scene](docs/elb-scene.png)
+| Day mode | Night mode |
+|---|---|
+| ![ELB scene](docs/elb-scene.png) | ![ELB scene, night mode](docs/elb-scene-dark.png) |
 
 It is the second half of a pair. The companion demo
 [Amazon SQS and Amazon SNS](https://ariel-tchougang.github.io/quick-demo-sqs-sns-visuals/) ([repository](https://github.com/ariel-tchougang/quick-demo-sqs-sns-visuals)) shows
@@ -38,10 +40,13 @@ Useful addresses (append to the page URL):
 | Address | Opens |
 |---|---|
 | `?lang=fr` / `?lang=en` | the page in French or English (the button in the top right toggles it too) |
+| `?theme=dark` / `?theme=light` | night or day mode, without remembering it (for screenshots) |
 | `?auto=1` | the scene on its own: calm, rush hour in round robin then in least outstanding requests, back to calm, a sick barista, in a loop |
 
-The page follows the system light/dark theme and the *reduce motion* setting: with reduced
-motion, things change place without travelling across the screen.
+The page starts in the system's light or dark theme. The 🌙/☀️ button in the top right switches
+between day mode (bright rooms, weak projectors) and night mode, and remembers the choice. The
+page also follows the *reduce motion* setting: with reduced motion, things change place without
+travelling across the screen.
 
 ---
 
@@ -147,7 +152,7 @@ quick-demo-elb-asg-visuals/
 │   ├── ui-elb.js       the scene
 │   └── app.js          routing, language, page chrome
 ├── tests/              tests of the simulation and of the scaling policy
-└── docs/               screenshot for this README
+└── docs/               screenshots for this README (day and night)
 ```
 
 The simulation is plain JavaScript with no dependency on the page, so its behaviour is tested
