@@ -2,6 +2,8 @@
 
 *English version: [README.md](./README.md)*
 
+**En ligne :** <https://ariel-tchougang.github.io/quick-demo-elb-asg-visuals/?lang=fr> (GitHub Pages, la même page ; une copie locale marche aussi hors ligne).
+
 Une page web animée qui explique la **répartition de charge (Elastic Load Balancing)** et
 **Amazon EC2 Auto Scaling** avec un café à l’heure de pointe. Un chef de salle confie chaque
 commande à un barista, pendant que l’équipe grandit et rétrécit avec l’affluence.

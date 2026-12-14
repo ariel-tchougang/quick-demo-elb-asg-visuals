@@ -2,6 +2,8 @@
 
 *Version française : [README-fr.md](./README-fr.md)*
 
+**Online:** <https://ariel-tchougang.github.io/quick-demo-elb-asg-visuals/> (GitHub Pages, the same page; it still works offline from a copy).
+
 An animated web page that explains **load balancing (Elastic Load Balancing)** and **Amazon EC2
 Auto Scaling** with a coffee shop at rush hour. A floor manager hands each order to a barista,
 while the team grows and shrinks with the crowd.
