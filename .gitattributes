@@ -1,0 +1,18 @@
+# Line endings: LF in the repository AND in working copies, on every platform.
+# Overrides core.autocrlf, so a Windows checkout no longer turns files into CRLF
+# and the same file never shows up as modified just because of the machine.
+* text=auto eol=lf
+
+# Windows scripts: keep CRLF (a .bat with LF endings can misbehave).
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Never touch binaries.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary

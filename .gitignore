@@ -1,0 +1,7 @@
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Design notes, kept locally
+PROPOSITIONS.md
